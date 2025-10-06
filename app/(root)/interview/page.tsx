@@ -2,7 +2,7 @@ import Agent from "@/components/Agent";
 import { getCurrentUser } from "@/lib/actions/auth.action";
 
 const Page = async () => {
-  const user = await getCurrentUser();
+  const user = await getCurrentUser() as any;
 
   return (
     <>
@@ -11,7 +11,7 @@ const Page = async () => {
       <Agent
         userName={user?.name!}
         userId={user?.id}
-        profileImage={user?.profileURL}
+        // profileImage={user?.profileURL}
         type="generate"
       />
     </>
