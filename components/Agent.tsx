@@ -167,10 +167,10 @@ const Agent = ({
         <div className="card-border">
           <div className="card-content">
             <Image
-              src="/user-avatar.png"
+              src="/user-avatar.jpg"
               alt="profile-image"
-              width={539}
-              height={539}
+              width={739}
+              height={739}
               className="rounded-full object-cover size-[120px]"
             />
             <h3>{userName}</h3>
